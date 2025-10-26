@@ -1,0 +1,106 @@
+name: flutter_app
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  google_fonts:
+  http:
+  multi_select_flutter: ^4.0.0
+  bloc:
+  shared_preferences:
+  dio:
+  flutter_bloc:
+  fluttertoast:
+  conditional_builder_null_safety:
+  youtube_player_iframe: ^2.2.0
+  cached_network_image:
+  equatable:
+  permission_handler:
+  agora_rtc_engine:    
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints:
+  flutter_svg:
+
+flutter:
+  uses-material-design: true
+  assets:
+  - assets/images/image_2.png
+  - assets/images/image_1.png
+  - assets/vectors/group_11041_x2.png
+  - assets/vectors/container_x2.svg
+  - assets/vectors/vecto.svg
+  - assets/vectors/rectangle_52_x2.svg
+  - assets/vectors/group_56_x2.svg
+  - assets/vectors/vector_x2.svg
+  - assets/vectors/rectangle_52_x2.svg
+  - assets/vectors/aaa.svg
+  - assets/vectors/mask_group_1_x2.svg
+  - assets/vectors/mask_group_x2.svg
+  - assets/vectors/mask_group_1_x2.svg
+  - assets/vectors/vector_2_x2.svg
+  - assets/vectors/mask_group_7_x2.svg
+  - assets/images/mask_5.png
+  - assets/images/filter.png
+  - assets/vectors/aaa.png
+  - assets/images/rectangle_509.jpeg
+  - assets/images/ellipse_154.png
+  - assets/images/aayy.png
+  - assets/vectors/group_5_x2.svg
+  - assets/images/working_remotely.png
+  - assets/images/vector.jpg
+  - assets/images/an-illustration-depicts-a-mfree-vector.jpg
+  - assets/images/time.png
+  - assets/images/check.png
+  - assets/images/delete-chat.png
+  - assets/images/paid-articles.png
+  - assets/images/free_.png
+  - assets/images/online-platform-banner-template_277904-8368.jpg
+  - assets/images/3279619.jpg
+  - assets/images/setting.png
+  - assets/images/tax.png
+  - assets/images/interview-concept-illustration_114360-1482.jpg
+  - assets/images/family.png
+  - assets/images/maze.png
+  - assets/images/blocked.png
+  - assets/images/social-interaction.png
+  - assets/images/puzzle.png
+  - assets/images/problemsolving.png
+  - assets/images/positivepsychology.png
+  - assets/images/p.png
+  - assets/images/psychologicalhelp.png
+  - assets/images/mentalpressure.png
+  - assets/images/puz.png
+  - assets/images/psychology.png
+  - assets/images/head.png
+  - assets/images/promotion.png
+  - assets/images/17048027.png
+  - assets/images/16459954.png
+  - assets/images/5760194.png
+  - assets/images/16641807.png
+
+fonts:
+  - family: RobotoCondensed
+    fonts:
+      - asset: assets/fonts/RobotoCondensed-Regular.ttf
+      - asset: assets/fonts/RobotoCondensed-Bold.ttf
+  - family: Rubik
+    fonts:
+      - asset: assets/fonts/Rubik-Regular.ttf
+      - asset: assets/fonts/Rubik-Bold.ttf
+
+
+
+
